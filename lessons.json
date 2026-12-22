@@ -53,25 +53,33 @@
                     "type": "video",
                     "title": "Welcome to C Programming for Everybody",
                     "media": "week01-history/01-00-about.m4v",
-                    "youtube": "XteaWkvontg"
+                    "youtube_26": "XteaWkvontg",
+                    "href": "https://video.tsugi.org/embed/CC4E/week01_history_01_00_about",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "A History of C, UNIX, and Computation before and after 1978",
                     "media": "week01-history/02-CC-01-History-Max.m4v",
-                    "youtube": "VZ2N0MuAUGA"
+                    "youtube_26": "VZ2N0MuAUGA",
+                    "href": "https://video.tsugi.org/embed/CC4E/week01_history_02_CC_01_History_Max",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Brian Kernighan - Building C at Bell Labs",
                     "media": "week01-history/03-2023-04-Kernighan-C.m4v",
-                    "youtube": "v8uLDu7LAEc"
+                    "youtube_26": "v8uLDu7LAEc",
+                    "href": "https://video.tsugi.org/embed/CC4E/week01_history_03_2023_04_Kernighan_C",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Chapter 0 - Introduction (Video)",
                     "media": "week01-history/04-Chapter-00.m4v",
-                    "youtube": "XSEGkAOxKZ4"
+                    "youtube_26": "XSEGkAOxKZ4",
+                    "href": "https://video.tsugi.org/embed/CC4E/week01_history_04_Chapter_00",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -172,7 +180,9 @@
                     "type": "video",
                     "title": "From Python to C - The Rosetta Stone Lecture",
                     "media": "week02-python/01-CC-02-Python.m4v",
-                    "youtube": "M4aPIiX3k9I"
+                    "youtube_26": "M4aPIiX3k9I",
+                    "href": "https://video.tsugi.org/embed/CC4E/week02_python_01_CC_02_Python",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -367,13 +377,17 @@
                     "type": "video",
                     "title": "Lecture: Historical Context For Chapter 1: A Tutorial Introduction",
                     "media": "week03-kr-01-intro/02-KR-01.m4v",
-                    "youtube": "tlroPQSX5Ss"
+                    "youtube_26": "tlroPQSX5Ss",
+                    "href": "https://video.tsugi.org/embed/CC4E/week03_kr_01_intro_02_KR_01",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "A Reading of Chapter 1: A Tutorial Introduction",
                     "media": "week03-kr-01-intro/01-Chapter-01.m4v",
-                    "youtube": "rPwBgsSnxCw"
+                    "youtube_26": "rPwBgsSnxCw",
+                    "href": "https://video.tsugi.org/embed/CC4E/week03_kr_01_intro_01_Chapter_01",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -567,13 +581,17 @@
                     "type": "video",
                     "title": "Lecture: Historical Context For Chapter 2: Types, Operators, and Expressions",
                     "media": "week04-kr-02-types/02-KR-02.m4v",
-                    "youtube": "420uNP1AC84"
+                    "youtube_26": "420uNP1AC84",
+                    "href": "https://video.tsugi.org/embed/CC4E/week04_kr_02_types_02_KR_02",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "A Reading of Chapter 2: Types, Operators, and Expressions",
                     "media": "week04-kr-02-types/01-Chapter-02.m4v",
-                    "youtube": "q0Ql0jhTPDU"
+                    "youtube_26": "q0Ql0jhTPDU",
+                    "href": "https://video.tsugi.org/embed/CC4E/week04_kr_02_types_01_Chapter_02",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -690,13 +708,17 @@
                     "type": "video",
                     "title": "Lecture: Historical Context For Chapter 3 - Control Flow",
                     "media": "week05-kr-03-control/02-KR-03.m4v",
-                    "youtube": "-mIMYytS020"
+                    "youtube_26": "-mIMYytS020",
+                    "href": "https://video.tsugi.org/embed/CC4E/week05_kr_03_control_02_KR_03",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "A Reading of Chapter 3 - Control Flow",
                     "media": "week05-kr-03-control/01-Chapter-03.m4v",
-                    "youtube": "5YZd9lebqDo"
+                    "youtube_26": "5YZd9lebqDo",
+                    "href": "https://video.tsugi.org/embed/CC4E/week05_kr_03_control_01_Chapter_03",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -825,13 +847,17 @@
                     "type": "video",
                     "title": "Lecture: Historical Context For Chapter 4 - Functions and Program Structure",
                     "media": "week06-kr-04-functions/02-KR-04.m4v",
-                    "youtube": "r3v5igV_CnU"
+                    "youtube_26": "r3v5igV_CnU",
+                    "href": "https://video.tsugi.org/embed/CC4E/week06_kr_04_functions_02_KR_04",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "A Reading of Chapter 4 - Functions and Program Structure",
                     "media": "week06-kr-04-functions/01-Chapter-04.m4v",
-                    "youtube": "4dyBj0Jm914"
+                    "youtube_26": "4dyBj0Jm914",
+                    "href": "https://video.tsugi.org/embed/CC4E/week06_kr_04_functions_01_Chapter_04",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -972,13 +998,17 @@
                     "type": "video",
                     "title": "Lecture: Historical Context For Chapter 5 - Pointers and Arrays",
                     "media": "week07-kr-05-pointers/01-KR-05.m4v",
-                    "youtube": "2RKRXVL-oks"
+                    "youtube_26": "2RKRXVL-oks",
+                    "href": "https://video.tsugi.org/embed/CC4E/week07_kr_05_pointers_01_KR_05",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "A Reading of Chapter 5 - Pointers and Arrays",
                     "media": "week07-kr-05-pointers/02-Chapter-05.m4v",
-                    "youtube": "f3RB6XW48q4"
+                    "youtube_26": "f3RB6XW48q4",
+                    "href": "https://video.tsugi.org/embed/CC4E/week07_kr_05_pointers_02_Chapter_05",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1153,19 +1183,25 @@
                     "type": "video",
                     "title": "Lecture: Looking at Chapter 6 of K&R C Using a Poem",
                     "media": "week08-kr-06-structures/01-KR-06-Frost.m4v",
-                    "youtube": "dSgt1uEqe9s"
+                    "youtube_26": "dSgt1uEqe9s",
+                    "href": "https://video.tsugi.org/embed/CC4E/week08_kr_06_structures_01_KR_06_Frost",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Lecture: Chapter 6 of K&R C  - Structures (1978 Edition)",
                     "media": "week08-kr-06-structures/02-KR-06-Structures.m4v",
-                    "youtube": "1MtzsZmcVFE"
+                    "youtube_26": "1MtzsZmcVFE",
+                    "href": "https://video.tsugi.org/embed/CC4E/week08_kr_06_structures_02_KR_06_Structures",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "A Reading of Chapter 6 - Structures",
                     "media": "week08-kr-06-structures/03-Chapter-06.m4v",
-                    "youtube": "U6yCkIckOqY"
+                    "youtube_26": "U6yCkIckOqY",
+                    "href": "https://video.tsugi.org/embed/CC4E/week08_kr_06_structures_03_Chapter_06",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1287,49 +1323,65 @@
                     "type": "video",
                     "title": "Object Oriented Programming - A Historical Perspective",
                     "media": "week09-oo/01-CC-03-01-Objects.m4v",
-                    "youtube": "GXkwKNEiYEI"
+                    "youtube_26": "GXkwKNEiYEI",
+                    "href": "https://video.tsugi.org/embed/CC4E/week09_oo_01_CC_03_01_Objects",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Brian Kernighan - C and C++ at Bell Labs",
                     "media": "week09-oo/02-2023-04-Kernighan-Plus.m4v",
-                    "youtube": "CtAysS8AlsE"
+                    "youtube_26": "CtAysS8AlsE",
+                    "href": "https://video.tsugi.org/embed/CC4E/week09_oo_02_2023_04_Kernighan_Plus",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "C++ Bjarne Stroustrup: Inventing C++",
                     "media": "week09-oo/03-2011-11-10-Bjarne.m4v",
-                    "youtube": "9fJ5rZhw4Fc"
+                    "youtube_26": "9fJ5rZhw4Fc",
+                    "href": "https://video.tsugi.org/embed/CC4E/week09_oo_03_2011_11_10_Bjarne",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Comparing Object Oriented Programming Approaches Across Languages",
                     "media": "week09-oo/04-CC-03-02-Variants.m4v",
-                    "youtube": "4_gXh8ezVYA"
+                    "youtube_26": "4_gXh8ezVYA",
+                    "href": "https://video.tsugi.org/embed/CC4E/week09_oo_04_CC_03_02_Variants",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Implementing Python-like Object Oriented Patterns in C",
                     "media": "week09-oo/05-CC-03-03-Objects.m4v",
-                    "youtube": "NLcouCpM8-s"
+                    "youtube_26": "NLcouCpM8-s",
+                    "href": "https://video.tsugi.org/embed/CC4E/week09_oo_05_CC_03_03_Objects",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Implementing the Python String (str) Class in C",
                     "media": "week09-oo/06-CC-03-04-String.m4v",
-                    "youtube": "dMfpD94g6Ho"
+                    "youtube_26": "dMfpD94g6Ho",
+                    "href": "https://video.tsugi.org/embed/CC4E/week09_oo_06_CC_03_04_String",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Implementing the Python List (list) Class in C",
                     "media": "week09-oo/07-CC-03-05-List.m4v",
-                    "youtube": "SX6A66WcFbg"
+                    "youtube_26": "SX6A66WcFbg",
+                    "href": "https://video.tsugi.org/embed/CC4E/week09_oo_07_CC_03_05_List",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Implementing the Python Dictionary (dict) Class in C",
                     "media": "week09-oo/08-CC-03-06-Dict.m4v",
-                    "youtube": "1vozbTuYSGw"
+                    "youtube_26": "1vozbTuYSGw",
+                    "href": "https://video.tsugi.org/embed/CC4E/week09_oo_08_CC_03_06_Dict",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1451,31 +1503,41 @@
                     "type": "video",
                     "title": "Implementing Encapsulation and Interfaces in C",
                     "media": "week10-abstraction/01-CC-04-01-Boundary.m4v",
-                    "youtube": "kMVmO0BpoMw"
+                    "youtube_26": "kMVmO0BpoMw",
+                    "href": "https://video.tsugi.org/embed/CC4E/week10_abstraction_01_CC_04_01_Boundary",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Exploring the Map Abstraction across Languages",
                     "media": "week10-abstraction/02-CC-04-02-Maps.m4v",
-                    "youtube": "pK_AOOKqhX8"
+                    "youtube_26": "pK_AOOKqhX8",
+                    "href": "https://video.tsugi.org/embed/CC4E/week10_abstraction_02_CC_04_02_Maps",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "A Quick Look at Unique Aspects of the C++ Object Oriented Pattern",
                     "media": "week10-abstraction/03-CC-04-03-CPP.m4v",
-                    "youtube": "VCrE9jYJBQo"
+                    "youtube_26": "VCrE9jYJBQo",
+                    "href": "https://video.tsugi.org/embed/CC4E/week10_abstraction_03_CC_04_03_CPP",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Implementing Encapsulation in C-Based Objects",
                     "media": "week10-abstraction/04-CC-04-04-Encapsulation.m4v",
-                    "youtube": "_HfYsyTi-tA"
+                    "youtube_26": "_HfYsyTi-tA",
+                    "href": "https://video.tsugi.org/embed/CC4E/week10_abstraction_04_CC_04_04_Encapsulation",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Building an Iterator Abstraction in C",
                     "media": "week10-abstraction/05-CC-04-05-Iterators.m4v",
-                    "youtube": "Wfln7WdYkN4"
+                    "youtube_26": "Wfln7WdYkN4",
+                    "href": "https://video.tsugi.org/embed/CC4E/week10_abstraction_05_CC_04_05_Iterators",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1580,37 +1642,49 @@
                     "type": "video",
                     "title": "Introduction: Building a HashMap and LinkedTreeMap in C",
                     "media": "week11-maps/01-CC-05-01-Intro.m4v",
-                    "youtube": "ZlFzDecW9TM"
+                    "youtube_26": "ZlFzDecW9TM",
+                    "href": "https://video.tsugi.org/embed/CC4E/week11_maps_01_CC_05_01_Intro",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Understanding Hash Computations",
                     "media": "week11-maps/02-CC-05-02-Hashing.m4v",
-                    "youtube": "7u6LStDRY0E"
+                    "youtube_26": "7u6LStDRY0E",
+                    "href": "https://video.tsugi.org/embed/CC4E/week11_maps_02_CC_05_02_Hashing",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Building a HashMap object in C",
                     "media": "week11-maps/03-CC-05-03-HashMap.m4v",
-                    "youtube": "_if6yo7twCc"
+                    "youtube_26": "_if6yo7twCc",
+                    "href": "https://video.tsugi.org/embed/CC4E/week11_maps_03_CC_05_03_HashMap",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Using Binary Trees as Data Structures",
                     "media": "week11-maps/04-CC-05-04-Trees.m4v",
-                    "youtube": "QWD3c4mZ-tU"
+                    "youtube_26": "QWD3c4mZ-tU",
+                    "href": "https://video.tsugi.org/embed/CC4E/week11_maps_04_CC_05_04_Trees",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Inserting Data Into a LinkedTreeMap in C",
                     "media": "week11-maps/05-CC-05-05-LinkedTreeMap.m4v",
-                    "youtube": "ACF-H4nQ5Pc"
+                    "youtube_26": "ACF-H4nQ5Pc",
+                    "href": "https://video.tsugi.org/embed/CC4E/week11_maps_05_CC_05_05_LinkedTreeMap",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Counting Words in Python and in C using a LinkedHashMap",
                     "media": "week11-maps/06-CC-05-06-Counting.m4v",
-                    "youtube": "g6Ew4vCPuSs"
+                    "youtube_26": "g6Ew4vCPuSs",
+                    "href": "https://video.tsugi.org/embed/CC4E/week11_maps_06_CC_05_06_Counting",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1727,61 +1801,81 @@
                     "type": "video",
                     "title": "Welcome to the CC4E Epilogue (9:12)",
                     "media": "week12-epilogue/01-CC-06-01.m4v",
-                    "youtube": "Jdu7vQbyTu4"
+                    "youtube_26": "Jdu7vQbyTu4",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_01_CC_06_01",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Guido van Rossum: Inside the Object Implementations in Python (18:31)",
                     "media": "week12-epilogue/02-2024-02-04-Guido-Impl.m4v",
-                    "youtube": "yJ-D9IkLK3Y"
+                    "youtube_26": "yJ-D9IkLK3Y",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_02_2024_02_04_Guido_Impl",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Looking at Guido's Implementation of String and List Classes in Python 0.0.9 (12:20)",
                     "media": "week12-epilogue/03-CC-06-02.m4v",
-                    "youtube": "R0DInCT6SOQ"
+                    "youtube_26": "R0DInCT6SOQ",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_03_CC_06_02",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Looking at Guido's Implementation of the Dictionary Class in Python 0.0.9 (13:40)",
                     "media": "week12-epilogue/06-CC-06-03.m4v",
-                    "youtube": "7N02xXVNfs4"
+                    "youtube_26": "7N02xXVNfs4",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_06_CC_06_03",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Looking at the Python 3.7 re-implementation of the Dictionary class (11:12)",
                     "media": "week12-epilogue/09-CC-06-04.m4v",
-                    "youtube": "UcwlMNym0pc"
+                    "youtube_26": "UcwlMNym0pc",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_09_CC_06_04",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Guido van Rossum: Designing the Python Object Oriented Pattern (15:40)",
                     "media": "week12-epilogue/10-2024-02-04-Guido-OO.m4v",
-                    "youtube": "fU8BmX2Clsk"
+                    "youtube_26": "fU8BmX2Clsk",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_10_2024_02_04_Guido_OO",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Code Walkthrough: Exploring Reference Counting in the Python String Object (9:24)",
                     "media": "week12-epilogue/04-CC-06-p1str-demo.m4v",
-                    "youtube": "g-Zq9Oj24IE"
+                    "youtube_26": "g-Zq9Oj24IE",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_04_CC_06_p1str_demo",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Code Walkthrough: Building the Python 0.0.9 list() Implementation (14:24)",
                     "media": "week12-epilogue/05-CC-06-p1list-demo.m4v",
-                    "youtube": "f-AdH22VF34"
+                    "youtube_26": "f-AdH22VF34",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_05_CC_06_p1list_demo",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Code Walkthrough: Building the Python 0.0.9 dict() Implementation (39:27)",
                     "media": "week12-epilogue/07-CC-06-p1dict-demo.m4v",
-                    "youtube": "Evau1mKsMvM"
+                    "youtube_26": "Evau1mKsMvM",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_07_CC_06_p1dict_demo",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Code Walkthrough: Building the Python 3.7 dict() Implementation (23:22)",
                     "media": "week12-epilogue/08-CC-06-p3dict-demo.m4v",
-                    "youtube": "eCtkUg5lMcg"
+                    "youtube_26": "eCtkUg5lMcg",
+                    "href": "https://video.tsugi.org/embed/CC4E/week12_epilogue_08_CC_06_p3dict_demo",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1831,7 +1925,9 @@
                     "type": "video",
                     "title": "A Reading of Chapter 7 - Input / Output",
                     "media": "week90-kr-07/01-Chapter-07.m4v",
-                    "youtube": "p0utHe1VCKM"
+                    "youtube_26": "p0utHe1VCKM",
+                    "href": "https://video.tsugi.org/embed/CC4E/week90_kr_07_01_Chapter_07",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1876,7 +1972,9 @@
                     "type": "video",
                     "title": "A Reading of Chapter 8 - The UNIX System Interface",
                     "media": "week91-kr-08/01-Chapter-08.m4v",
-                    "youtube": "Au1eiiceVks"
+                    "youtube_26": "Au1eiiceVks",
+                    "href": "https://video.tsugi.org/embed/CC4E/week91_kr_08_01_Chapter_08",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
